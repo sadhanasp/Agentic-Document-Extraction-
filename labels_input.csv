@@ -1,0 +1,6 @@
+file,doc_type,invoice_number,invoice_date,seller,buyer,total,bill_number,visit_date,hospital_name,patient_name,services,prescription_id,date,doctor_name,medicines,signature_present
+sample-invoice.pdf,invoice,INV-2025-001,2025-08-20,Acme Pvt Ltd,Sadhana S P,2500.00,,,,,,,,
+invoice2-1.pdf,invoice,INV-2025-002,2025-08-21,XYZ Ltd,Rahul Kumar,3100.50,,,,,,,,
+pdf-medi-bill-2_compress.pdf,medical_bill,,,,,,MB-2025-001,2025-08-18,City Hospital,Priya Sharma,"Consultation; X-ray",,,4500.00,
+prescription1.png,prescription,,,,,,,,,,,RX-2025-001,2025-08-19,Dr. Meena Rao,"Paracetamol 500mg; 1 tab bd",true
+invoice3.pdf,invoice,0012820,2019-08-27,"ConIncorporated, 305 Fleet Rd, Fleet, Hampshire County, GU51 3BU","Caitlin Roberts, Awthentikz, 89 Annfield Rd, BEARLEY, CV37 7GQ",18109.78,,,,,,,,

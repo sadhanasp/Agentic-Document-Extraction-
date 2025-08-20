@@ -1,0 +1,13 @@
+streamlit
+openai
+langchain
+pydantic
+pdf2image
+pytesseract
+pillow
+opencv-python
+pdfplumber
+python-dateutil
+regex
+rapidfuzz
+tenacity
